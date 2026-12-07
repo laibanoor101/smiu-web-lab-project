@@ -1,0 +1,58 @@
+/* ===== Theme colours ===== */
+:root {
+  --brand: #6d5dfc;
+  --brand-2: #22c3b5;
+  --ink: #1f2340;
+}
+body { font-family: "Poppins", sans-serif; }
+html { scroll-behavior: smooth; }
+
+/* ===== Navbar ===== */
+.navbar { backdrop-filter: blur(10px); background: rgba(255, 255, 255, 0.85); }
+[data-bs-theme="dark"] .navbar { background: rgba(25, 27, 45, 0.85); }
+.navbar-brand { font-weight: 700; color: var(--brand) !important; }
+.nav-link.active-page { color: var(--brand) !important; font-weight: 600; }
+.btn-brand { background: var(--brand); border: 0; color: #fff; border-radius: 50px; padding: 0.5rem 1.4rem; }
+.btn-brand:hover { background: #5646e0; color: #fff; }
+
+/* ===== Hero ===== */
+.hero {
+  position: relative; overflow: hidden; color: #fff; padding: 7rem 0 6rem;
+  background: linear-gradient(135deg, #6d5dfc 0%, #8e6bff 50%, #22c3b5 100%);
+}
+.hero::before, .hero::after {
+  content: ""; position: absolute; border-radius: 50%; background: rgba(255, 255, 255, 0.12);
+}
+.hero::before { width: 380px; height: 380px; top: -120px; right: -80px; }
+.hero::after { width: 260px; height: 260px; bottom: -100px; left: -60px; }
+.hero .container { position: relative; z-index: 1; }
+.page-head { padding: 4rem 0 3rem; }
+
+/* ===== Cards ===== */
+.soft-card {
+  border: 0; border-radius: 1.25rem; box-shadow: 0 8px 30px rgba(60, 60, 120, 0.1);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+.soft-card.lifted { transform: translateY(-6px); box-shadow: 0 14px 36px rgba(109, 93, 252, 0.25); }
+.icon-box {
+  width: 54px; height: 54px; border-radius: 14px; display: grid; place-items: center;
+  font-size: 1.5rem; color: #fff; background: linear-gradient(135deg, var(--brand), var(--brand-2));
+}
+.counter-num { font-size: 2.6rem; font-weight: 700; color: var(--brand); }
+
+/* ===== Tasks ===== */
+.task-card.is-done .task-title { text-decoration: line-through; opacity: 0.55; }
+.filter-btn.active { background: var(--brand); border-color: var(--brand); color: #fff; }
+
+/* ===== FAQ ===== */
+.faq-q { cursor: pointer; font-weight: 600; }
+.faq-a { display: none; }
+
+/* ===== Footer ===== */
+.site-footer { background: var(--ink); color: #c9cbe4; }
+.site-footer a { color: #fff; text-decoration: none; }
+
+@media (max-width: 575.98px) {
+  .hero { padding: 4.5rem 0 4rem; }
+  .hero h1 { font-size: 2rem; }
+}
